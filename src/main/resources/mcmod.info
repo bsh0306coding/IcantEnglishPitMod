@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "${modid}",
+    "name": "MyPit",
+    "description": "Hypixel The Pit information display. No automation.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": [],
+    "dependencies": []
+  }
+]
